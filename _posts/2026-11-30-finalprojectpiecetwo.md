@@ -29,10 +29,11 @@ The Frosty-The-Snowman Plushy Materials List:
 
 
 The Frosty-The-Snowman Plushy Revised Paper Prototype:
-
+![FrostyPaperProtoFront](https://github.com/leach2.github.io/assets/img/PPFront.jpeg)
+![FrostyPaperProtoBack](https://github.com/leach2.github.io/assets/img/PPBack.jpeg)
 
 The Frosty-The-Snowman Plushy Alligator Prototype:
-
+![FrostyAlligatorProto](https://github.com/leach2.github.io/assets/img/Alligator.jpeg)
 
 The Frosty-The-Snowman Plushy In-Action: (two states)
 
