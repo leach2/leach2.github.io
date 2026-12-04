@@ -25,8 +25,17 @@ The Frosty-The-Snowman Plushy Materials List:
 - Arduino Temperature Sensor
 - Arduino Buzzer
 - Arduino Off-Board LEDs
-- ect.
+- 2 Snaps
+- 2 Sheets White Felt
+- 1 Sheet Black Felt
+- 1 Sheet Red Felt
+- Gray Conductive Thread
+- Light Blue Decorative Thread
+- Paper Towels (stuffing)
 
+The Frosty-The-Snowman Plushy Front & Back:
+![FrostyFinalFront](https://leach2.github.io/assets/img/FinishedFront.jpeg)
+![FrostyFinalBack](https://leach2.github.io/assets/img/FinishedBack.jpeg)
 
 The Frosty-The-Snowman Plushy Revised Paper Prototype:
 ![FrostyPaperProtoFront](https://leach2.github.io/assets/img/PPFront.jpeg)
@@ -38,6 +47,8 @@ The Frosty-The-Snowman Plushy Alligator Prototype:
 
 
 The Frosty-The-Snowman Plushy In-Action: (two states)
+![FrostyBlueState](https://leach2.github.io/assets/img/BlueState.jpeg)
+![FrostyRedState](https://leach2.github.io/assets/img/RedState.jpeg)
 
 
 Tips to My Past Self:
@@ -46,8 +57,3 @@ In coding, I used almost ALL of what I had learned through all previous codes to
 
 Citations of Music:
 "Frosty-The-Snowman" Arduino-Compatible Notes/Song via GoogleGemini
-
-
-The Winter Eyemask Revised Paper Prototype:
-![RevisedPaperProto](https://leach2.github.io/assets/img/PaperProto.jpg) 
-![RevisedPaperProto](https://leach2.github.io/assets/img/PaperProto.jpg)
