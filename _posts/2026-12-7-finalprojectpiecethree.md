@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Final Project Piece Three 
-subtitle: Due 12/8/2026
+subtitle: Due 12/7/2026
 gh-repo: daattali/beautiful-jekyll
 gh-badge: [star, fork, follow]
 tags: [test]
