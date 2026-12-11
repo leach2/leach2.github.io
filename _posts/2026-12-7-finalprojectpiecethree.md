@@ -47,5 +47,5 @@ Frosty-The-Snowman's Blanket In Action:
 ![BlanketInAction](https://leach2.github.io/assets/img/BlanketInAction.jpeg)
 
 Tips to My Past Self:
-
+After all the code was done as required for the previous project piece, this piece was actually very straightforward to make. My only tips would be to cut out all the embroidery pieces first to make sure the size and scale are as desired before sewing, and also to map out where the conductive thread will go to avoid the possibility of overlapping and short-circuiting the whole circuit. I did the former well and am happy with the way the embroidery visual came out, however I think I could've improved upon the latter. There are no points where short-circuiting is a possibility, but by not mapping out my use of conducive thread I made the traces more roundabout than they had to be which cost me efficiency in sewing. 
 
