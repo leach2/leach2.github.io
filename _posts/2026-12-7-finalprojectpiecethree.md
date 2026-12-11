@@ -40,10 +40,11 @@ Frosty-The-Snowman's Blanket Alligator Clip Prototype:
 
 
 Completed Frosty-The-Snowman Blanket:
-
+![FinishedBlanketFront](https://leach2.github.io/assets/img/FinishedBlanketFront.jpeg)
+![FinishedBlanketBack](https://leach2.github.io/assets/img/FinishedBlanketBack.jpeg)
 
 Frosty-The-Snowman's Blanket In Action:
-
+![BlanketInAction](https://leach2.github.io/assets/img/BlanketInAction.jpeg)
 
 Tips to My Past Self:
 
