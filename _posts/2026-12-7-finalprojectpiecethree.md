@@ -27,7 +27,8 @@ Frosty-The-Snowman's Blanket Materials List:
 - 1 Sheet White Felt
 - 1 Sheet Red Felt
 - Conductive Thread
-- __(color(s))__ Decorative Thread
+- Royal Blue Decorative Thread
+- 1 Sharpie Marker (eye, mouth, & button details)
 
 Frosty-The-Snowman's Blanket Revised Paper Prototype:
 ![RevisedPaperProtoFront](https://leach2.github.io/assets/img/BlanketRevisedPaperProtoFront.jpeg)
@@ -38,7 +39,10 @@ Frosty-The-Snowman's Blanket Alligator Clip Prototype:
 ![BlanketAlligatorProto](https://leach2.github.io/assets/img/BlanketAlligatorProto.jpg)
 
 
-Frosty-The-Snowman's Blanket In Action: (two states)
+Completed Frosty-The-Snowman Blanket:
+
+
+Frosty-The-Snowman's Blanket In Action:
 
 
 Tips to My Past Self:
