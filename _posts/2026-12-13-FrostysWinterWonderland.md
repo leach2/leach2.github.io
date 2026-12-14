@@ -38,6 +38,10 @@ Project Collection Demonstration Pitch:
 ![PitchFramework](https://leach2.github.io/assets/img/PitchFramework.jpg)
 
 
+Citations:
+Frosty-The-Snowman Music Code by Google Gemini
+
+
 Links to 3 Revised Project BlogPosts:
 - The Winter Eyemask:  https://leach2.github.io/2026-11-17-finalprojectpieceone/
 - The Frosty-The-Snowman Plushy:  https://leach2.github.io/2026-11-30-finalprojectpiecetwo/
