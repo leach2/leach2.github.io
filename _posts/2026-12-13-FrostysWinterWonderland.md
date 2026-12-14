@@ -10,6 +10,7 @@ mathjax: true
 author: Ryan Leach
 ---
 
+
 FROSTY'S WINTER WONDERLAND
 
 
@@ -34,6 +35,7 @@ Demonstration Day Handout:
 
 
 Project Collection Demonstration Pitch:
+![PitchFramework](https://leach2.github.io/assets/img/PitchFramework.jpg)
 
 
 Links to 3 Revised Project BlogPosts:
