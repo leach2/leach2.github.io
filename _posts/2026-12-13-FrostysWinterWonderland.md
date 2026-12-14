@@ -18,9 +18,11 @@ Class Takeaway:
 
 
 Project Collection Image:
+![ProjectCollection](https://leach2.github.io/assets/img/--.jpg)
 
 
 Demonstration Day Handout:
+![DemonstrationDayHandout](https://leach2.github.io/assets/img/Handout.jpg)
 
 
 Project Collection Demonstration Pitch:
